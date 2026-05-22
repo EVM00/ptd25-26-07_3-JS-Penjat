@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Exercici07-3</title>
+</head>
+<body onload="inicializar()">
+    <!-- HACER CODIGO PARA QUE SE OCULTEN I MUESTREN QUANDO SE EMPIEZA, PIERDE O GANA -->
+    <div class="ganar" id="text_ganar">
+        <h1>HAS GANADO</h1>
+    </div>
+    <div class="perder" id="text_perder">
+        <h1>HAS PERDIDO</h1>
+    </div>
+
+    <div class="left">
+        <img src="" alt="" id="imatge">
+        <button onclick="inicializar()">REINICIAR</button>
+    </div>
+    <div class="center">
+        <h2 id="paraula"></h2>
+        <input type="text" id="input">
+        <button onclick="enviar()">ENVIAR</button>
+    </div>
+    <div class="right">
+        <h3>LLETRES</h3>
+        <h3 class="lletres_servides" id="output0"></h3>
+    </div>
+
+
+    <script src="JS/ex07-3.js"></script>
+</body>
+</html>
